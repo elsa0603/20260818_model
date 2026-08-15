@@ -82,7 +82,7 @@ with st.sidebar:
     trees = st.slider("樹的數量 n_estimators", 50, 300, 100, 50)
     max_depth = st.slider("每棵樹最大深度 max_depth", 2, 20, 8)
     min_leaf = st.slider("葉節點最少樣本 min_samples_leaf", 1, 20, 5)
-    st.info("課堂上只調這三個參數，觀察 MAE 與 R² 如何變化。")
+    #st.info("課堂上只調這三個參數，觀察 MAE 與 R² 如何變化。")
 
 model, result, mae, r2 = train_model(df, trees, max_depth, min_leaf)
 
